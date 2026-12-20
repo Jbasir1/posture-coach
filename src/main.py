@@ -1,16 +1,3 @@
-"""
-Real Time Posture Coach — Minimum Viable Result (proposal section 5).
-
-A terminal app that reads the webcam, runs MediaPipe Pose, classifies
-posture with a simple angle threshold (see posture_classifier.py), prints
-"Good" / "Bad" at ~10fps, and beeps once posture has been bad for
-10 straight seconds (see rolling_window.py).
-
-Run:
-    python src/main.py
-
-Press 'q' in the preview window, or Ctrl+C in the terminal, to quit.
-"""
 
 import time
 from pathlib import Path
