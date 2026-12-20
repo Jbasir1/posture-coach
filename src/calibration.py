@@ -8,14 +8,14 @@ and classify() compares later frames with that baseline.
 
 from statistics import median
 
-SETTLE_SECONDS = 2.0  # time to sit up before we start measuring
+SETTLE_SECONDS = 2.0  
 SAMPLE_SECONDS = 3.0
 
 
 class Calibrator:
     def __init__(self) -> None:
         self.done = False
-        self.baseline = None  # stays None for a side-on camera
+        self.baseline = None  
         self._start = None
         self._samples = []
 
