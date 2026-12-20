@@ -29,7 +29,7 @@ FRAME_INTERVAL_SEC = 1.0 / TARGET_FPS
 
 SHOW_PREVIEW_WINDOW = True
 
-# "lite" is MediaPipe's fastest pose model (was model_complexity=0).
+
 MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "pose_landmarker_lite.task"
 
 
@@ -74,9 +74,9 @@ def main() -> None:
 
                 now = time.time()
                 if now - last_tick < FRAME_INTERVAL_SEC:
-                    # Throttle to ~10 fps so we don't burn CPU faster than needed.
+                  
                     if SHOW_PREVIEW_WINDOW:
-                        # Keep the last annotated frame up so its text doesn't flicker.
+                        
                         if cv2.waitKey(1) & 0xFF == ord("q"):
                             break
                     continue
