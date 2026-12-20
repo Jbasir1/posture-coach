@@ -7,16 +7,6 @@ This repo currently implements the **Minimum Viable Result (MVR)** from the
 proposal: a terminal app that prints "Good" / "Bad" posture at ~10fps using
 an angle-threshold rule, and beeps after 10 straight seconds of bad posture.
 
-## Status
-
-- [x] MediaPipe Pose wired up to live webcam feed
-- [x] Angle-threshold baseline classifier (torso + neck angle vs. vertical)
-- [x] Rolling 10s window evaluator with 3s good-streak reset
-- [x] Local beep alert
-- [ ] Data collection (Week 7)
-- [ ] Labeled dataset + feature extraction script (Week 7–8)
-- [ ] Random Forest / MLP classifier trained on real data (Week 10)
-- [ ] Latency profiling (Week 12)
 
 ## Setup
 
